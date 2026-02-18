@@ -1,0 +1,349 @@
+{
+  "1": {
+    "type": "memory",
+    "title": "Ramadan Symbols",
+    "emoji": "🏮",
+    "pairs": ["🏮","🏮","🌙","🌙","⭐","⭐","🕌","🕌"],
+    "special": "☪️"
+  },
+
+  "2": {
+    "type": "quiz",
+    "title": "Ramadan Month",
+    "emoji": "🌙",
+    "question": "In which month was the Quran revealed?",
+    "options": [
+      "Ramadan",
+      "Muharram",
+      "Safar",
+      "Rabi al-Awwal"
+    ],
+    "correct": 0,
+    "hint": "📖 This month includes fasting."
+  },
+
+  "3": {
+    "type": "memory",
+    "title": "Masjid & Worship",
+    "emoji": "🕌",
+    "pairs": ["🕌","🕌","🕋","🕋","📿","📿","☪️","☪️"],
+    "special": "✨"
+  },
+
+  "4": {
+    "type": "quiz",
+    "title": "Imam Ali (AS)",
+    "emoji": "🦁",
+    "question": "Who was the first Imam?",
+    "options": [
+      "Imam Ali (AS)",
+      "Imam Hassan (AS)",
+      "Imam Hussain (AS)",
+      "Imam Sajjad (AS)"
+    ],
+    "correct": 0,
+    "hint": "🔢 He comes first in the list of Imams."
+  },
+
+  "5": {
+    "type": "memory",
+    "title": "Prayer Items",
+    "emoji": "🧎",
+    "pairs": ["🧎","🧎","📿","📿","📖","📖","🤲","🤲"],
+    "special": "🕌"
+  },
+
+  "6": {
+    "type": "quiz",
+    "title": "Imam Hassan (AS)",
+    "emoji": "🌹",
+    "question": "Which Imam had a son named Qasim?",
+    "options": [
+      "Imam Hassan (AS)",
+      "Imam Hussain (AS)",
+      "Imam Ali (AS)",
+      "Imam Sajjad (AS)"
+    ],
+    "correct": 0,
+    "hint": "🕊️ He chose peace over fighting."
+  },
+
+  "7": {
+    "type": "memory",
+    "title": "Charity",
+    "emoji": "🎁",
+    "pairs": ["🎁","🎁","🍞","🍞","🤲","🤲","💝","💝"],
+    "special": "🌸"
+  },
+
+  "8": {
+    "type": "quiz",
+    "title": "Imam Hussain (AS)",
+    "emoji": "🏜️",
+    "question": "Where was Imam Hussain (AS) martyred?",
+    "options": [
+      "Karbala",
+      "Makkah",
+      "Madinah",
+      "Najaf"
+    ],
+    "correct": 0,
+    "hint": "🏜️ It is a desert land."
+  },
+
+  "9": {
+    "type": "memory",
+    "title": "Tasbih",
+    "emoji": "📿",
+    "pairs": ["📿","📿","🟤","🟤","🟢","🟢","🟡","🟡"],
+    "special": "🤲"
+  },
+
+  "10": {
+    "type": "quiz",
+    "title": "Imam Sajjad (AS)",
+    "emoji": "📖",
+    "question": "Which book of duas is linked to Imam Sajjad (AS)?",
+    "options": [
+      "Sahifa Sajjadiyya",
+      "Nahjul Balagha",
+      "Mafatih al-Jinan",
+      "Tafsir al-Mizan"
+    ],
+    "correct": 0,
+    "hint": "📚 It is a collection of supplications."
+  },
+
+  "11": {
+    "type": "memory",
+    "title": "Good Manners",
+    "emoji": "🌸",
+    "pairs": ["🌸","🌸","😊","😊","🤝","🤝","💞","💞"],
+    "special": "✨"
+  },
+
+  "12": {
+    "type": "quiz",
+    "title": "Imam Baqir (AS)",
+    "emoji": "📚",
+    "question": "What does the title 'Baqir' mean?",
+    "options": [
+      "One who opens knowledge",
+      "The brave one",
+      "The traveler",
+      "The ruler"
+    ],
+    "correct": 0,
+    "hint": "📖 It is related to learning."
+  },
+
+  "13": {
+    "type": "memory",
+    "title": "Suhoor",
+    "emoji": "🌅",
+    "pairs": ["🌅","🌅","🍞","🍞","🥛","🥛","🤲","🤲"],
+    "special": "✨"
+  },
+
+  "14": {
+    "type": "quiz",
+    "title": "Imam Sadiq (AS)",
+    "emoji": "📘",
+    "question": "Which Imam taught many students of Islamic knowledge and was the 6th Imam(A.S)?",
+    "options": [
+      "Imam Sadiq (AS)",
+      "Imam Kazim (AS)",
+      "Imam Jawad (AS)",
+      "Imam Hadi (AS)"
+    ],
+    "correct": 0,
+    "hint": "🎓 He lived during a time of teaching."
+  },
+
+  "15": {
+    "type": "memory",
+    "title": "Imam Hassan (AS)",
+    "emoji": "👑",
+    "pairs": ["👑","👑","🌹","🌹","🕊️","🕊️","🤍","🤍"],
+    "special": "✨"
+  },
+
+  "16": {
+    "type": "quiz",
+    "title": "Imam Kazim (AS)",
+    "emoji": "🔑",
+    "question": "What is Imam Kazim (AS) famous for?",
+    "options": [
+      "Controlling anger",
+      "Leading armies",
+      "Travelling often",
+      "Building palaces"
+    ],
+    "correct": 0,
+    "hint": "🧠 It relates to patience."
+  },
+
+  "17": {
+    "type": "memory",
+    "title": "Prophets",
+    "emoji": "🕋",
+    "pairs": ["🕋","🕋","📖","📖","🕊️","🕊️","☪️","☪️"],
+    "special": "🌟"
+  },
+
+  "18": {
+    "type": "quiz",
+    "title": "Imam Ridha (AS)",
+    "emoji": "🌍",
+    "question": "Where is the shrine of Imam Ridha (AS)?",
+    "options": [
+      "Mashhad",
+      "Najaf",
+      "Karbala",
+      "Qom"
+    ],
+    "correct": 0,
+    "hint": "📍 It is a major city visited by millions."
+  },
+
+  "19": {
+    "type": "memory",
+    "title": "Laylatul Qadr",
+    "emoji": "✨",
+    "pairs": ["✨","✨","🌙","🌙","📖","📖","🤲","🤲"],
+    "special": "🌙"
+  },
+
+  "20": {
+   
+  "type": "quiz",
+  "title": "Imam Jawad (AS)",
+  "emoji": "👶",
+  "question": "What is another name of Imam Jawad (AS)?",
+  "options": [
+    "Imam Taqi (AS)",
+    "Imam Baqir (AS)",
+    "Imam Hadi (AS)",
+    "Imam Ridha (AS)"
+  ],
+  "correct": 0,
+  "hint": "📛 It is a title meaning pious."
+
+
+  },
+
+  "21": {
+    "type": "memory",
+    "title": "Quran Night",
+    "emoji": "📖",
+    "pairs": ["📖","📖","🌙","🌙","⭐","⭐","🤲","🤲"],
+    "special": "✨"
+  },
+
+  "22": {
+  "type": "quiz",
+  "title": "Imam Hadi (AS)",
+  "emoji": "🕊️",
+  "question": "In which city is Imam Hadi (AS) buried?",
+  "options": [
+    "Samarra",
+    "Karbala",
+    "Najaf",
+    "Makkah"
+  ],
+  "correct": 0,
+  "hint": "📍 It is a city in Iraq."
+},
+
+  "23": {
+    "type": "memory",
+    "title": "Laylatul Qadr",
+    "emoji": "💫",
+    "pairs": ["💫","💫","✨","✨","📖","📖","☪️","☪️"],
+    "special": "🕯️"
+  },
+
+  "24": {
+    "type": "quiz",
+    "title": "Imam Askari (AS)",
+    "emoji": "🌙",
+    "question": "Who was the father of Imam Mahdi (AJ)?",
+    "options": [
+      "Imam Hasan Askari (AS)",
+      "Imam Hadi (AS)",
+      "Imam Jawad (AS)",
+      "Imam Ridha (AS)"
+    ],
+    "correct": 0,
+    "hint": "👨‍👦 He was the 11th Imam."
+  },
+
+  "25": {
+    "type": "memory",
+    "title": "Allah’s Creation",
+    "emoji": "🌿",
+    "pairs": ["🌿","🌿","🌺","🌺","🌴","🌴","🍃","🍃"],
+    "special": "🌸"
+  },
+
+  "26": {
+    "type": "quiz",
+    "title": "Imam Mahdi (AJ)",
+    "emoji": "🌟",
+    "question": "Which Prophet (a.s) has the same name as Imam Mahdi (AJ)?",
+    "options": [
+      "Prophet Muhammad (PBUH)",
+      "Prophet Nuh (AS)",
+      "Prophet Yusuf (AS)",
+      "Prophet Ismail (AS)"
+    ],
+    "correct": 0,
+    "hint": "🔢 The final one."
+  },
+
+  "27": {
+    "type": "memory",
+    "title": "Laylatul Qadr",
+    "emoji": "🌠",
+    "pairs": ["🌠","🌠","✨","✨","📖","📖","🤲","🤲"],
+    "special": "🌙"
+  },
+
+  "28": {
+    "type": "quiz",
+    "title": "Ahlulbayt",
+    "emoji": "👪",
+    "question": "Who are the Ahlulbayt?",
+    "options": [
+      "The family of the Prophet ﷺ",
+      "All companions",
+      "All Muslims",
+      "Only scholars"
+    ],
+    "correct": 0,
+    "hint": "🏠 It means household."
+  },
+
+  "29": {
+    "type": "memory",
+    "title": "Eid Moon",
+    "emoji": "🌕",
+    "pairs": ["🌕","🌕","🌙","🌙","⭐","⭐","✨","✨"],
+    "special": "🎉"
+  },
+
+  "30": {
+    "type": "quiz",
+    "title": "Imams",
+    "emoji": "🏆",
+    "question": "Which Surah should be recited most in Ramadan?",
+    "options": [
+      "Surah Al-Qadr",
+      "Surah Al-Ikhlas",
+      "Surah Al-Falaq",
+      "Surah An-Nas"
+    ],
+    "correct": 0,
+    "hint": "🔢 More than ten."
+  }
+}

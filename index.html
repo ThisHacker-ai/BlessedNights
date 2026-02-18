@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahe Ramadan 1447 Journey</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400..700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="girl-mode">
+    <!-- TOP HEADER -->
+    <div class="candy-top">
+        <div class="greeting">
+            <h1>Mahe Ramadan 1447 Journey</h1>
+            <p id="currentDayDisplay">🌙 Loading Ramadan calendar...</p>  <!-- ✅ FIXED -->
+        </div>
+        <div class="toggle-candy">
+            <button id="girlBtn" class="candy-btn active">🌸 Girl</button>
+            <button id="boyBtn" class="candy-btn">🌿 Boy</button>
+        </div>
+        <div class="stats-sprinkles">
+            <span id="daysCompletedStat">⭐ 0/30</span>
+            <span id="streakStat">🔥 0</span>
+        </div>
+    </div>
+
+    <!-- JOURNEY MAP -->
+    <div class="journey-candy">
+        <div class="board-game">
+            <div class="station-row row1" id="row1"></div>
+            <div class="station-row row2" id="row2"></div>
+            <div class="station-row row3" id="row3"></div>
+            <div class="station-row row4" id="row4"></div>
+            <div class="station-row row5" id="row5"></div>
+        </div>
+        <p class="candy-hint">Select the Day!</p>
+    </div>
+
+    <!-- DAILY PANEL (hidden by default) -->
+    <div id="dailyPanel" class="daily-candy-panel">
+        <button id="backToJourneyBtn" class="back-candy">⬅ Back to Candy Trail</button>
+        <div class="cards-candy" id="cardsContainer"></div>
+
+        <!-- PROGRESS + BADGES -->
+        <!-- REPLACE this section in your index.html -->
+<!-- Find: <div class="progress-booth"> and replace the whole booth with this: -->
+
+<div class="progress-booth">
+
+  <!-- LEFT COLUMN: stats + progress -->
+  <div style="flex:1; min-width:0; width:100%;">
+    <h2 style="font-size:2rem; margin-bottom:15px;">🏆</h2>
+
+    <!-- 3 stat cards — horizontal row -->
+    <div class="stats-row">
+      <div class="stat-card">
+        <span class="stat-icon">📿</span>
+        <span class="stat-number" id="sidebarDays">0</span>
+        <span class="stat-label">Duas</span>
+      </div>
+      <div class="stat-card green">
+        <span class="stat-icon">⭐</span>
+        <span class="stat-number" id="totalGoodDeeds">0</span>
+        <span class="stat-label">Stars</span>
+      </div>
+      <div class="stat-card yellow">
+        <span class="stat-icon">🔥</span>
+        <span class="stat-number" id="sidebarStreak">0</span>
+        <span class="stat-label">Streak</span>
+      </div>
+    </div>
+
+    <p style="font-size:1.2rem; font-weight:700; margin:15px 0 5px;">
+      ✅ Days: <span id="sidebarDaysComplete">0</span>/30
+    </p>
+    <progress id="duaProgress" value="0" max="30"
+      style="width:100%; height:22px; border-radius:30px; margin-top:10px;">
+    </progress>
+    <p style="font-size:0.8rem; color:#6d495c; margin-top:5px;">Duas Progress</p>
+  </div>
+
+  <!-- WhatsApp Share Button for the Day -->
+<div style="margin: 20px 0; text-align: center;">
+    <button onclick="shareFullDayOnWhatsApp()" 
+            style="background: #25D366; border: none; border-bottom: 6px solid #128C7E; padding: 15px 25px; border-radius: 60px; color: white; font-weight: bold; border: 4px solid white; cursor: pointer; font-size: 1.2rem; display: inline-flex; align-items: center; gap: 10px; box-shadow: 0 8px 0 #128C7E; transition: 0.05s; width: 100%; justify-content: center;">
+        <span style="font-size: 1.5rem;">📱</span> 
+        Share Today's Ramadan Journey
+        <span style="font-size: 1.5rem;">🌙</span>
+    </button>
+    <p style="font-size: 0.8rem; color: #6d495c; margin-top: 5px;">Share with family & friends! ✨</p>
+</div>
+
+  <!-- RIGHT COLUMN: badges + tomorrow -->
+  <div style="width:100%;">
+    <h2 style="font-size:2rem;">🎖️ Badges</h2>
+    <div style="display:flex; gap:1rem; flex-wrap:wrap; margin-top:8px;">
+      <span class="badge-candy" id="badge7day">🔥 7‑day</span>
+      <span class="badge-candy" id="badgeLaylatul" style="opacity:0.7;">🌙 Laylatul Qadr</span>
+      <span class="badge-candy" id="badgeJummah"> Jummah</span>
+    </div>
+    <p style="font-size:1.3rem; margin-top:24px;">
+      🌟 Tomorrow: <span id="tomorrowPreview">Day 2</span>
+    </p>
+    <p style="font-size:1.1rem; background:#ffe0a5; padding:8px 16px;
+       border-radius:40px; margin-top:12px;" id="gregorianPreview">Loading...</p>
+    <button id="certificate-sidebar-btn" onclick="generateDay30Certificate()"
+    style="display: none; background:#ffd966; border:4px solid white; border-bottom:6px solid #b87e4a;
+           font-size:1.1rem; padding:12px 20px; border-radius:50px;
+           color:#5e3c1f; font-weight:bold; cursor:pointer; margin-top:15px; width:100%;">
+    🏆 Get Your Ramadan Certificate 🏆
+</button>
+  </div>
+
+</div>
+
+
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+
+<!-- 🔧 SECRET TEST PANEL - Only visible in development -->
+<!-- <div style="position: fixed; bottom: 20px; right: 20px; background: white; border: 6px solid #ffb3c6; border-radius: 30px; padding: 20px; box-shadow: 0 10px 0 #d48d8d; z-index: 9999; max-width: 300px;">
+    <h3 style="color: #613a4b; margin-bottom: 10px;">🧪 TEST MODE</h3>
+    <p style="margin-bottom: 10px;">Current day: <strong id="testCurrentDay">1</strong></p>
+    <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+        <button onclick="forceDay(1)" style="background: #ffdbeb; border: 3px solid white; border-radius: 40px; padding: 8px 16px; cursor: pointer; box-shadow: 0 4px 0 #e68a9e;">Day 1</button>
+        <button onclick="forceDay(2)" style="background: #ffdbeb; border: 3px solid white; border-radius: 40px; padding: 8px 16px; cursor: pointer; box-shadow: 0 4px 0 #e68a9e;">Day 2</button>
+        <button onclick="forceDay(15)" style="background: #ffeaa5; border: 3px solid white; border-radius: 40px; padding: 8px 16px; cursor: pointer; box-shadow: 0 4px 0 #dbb786;">✨ Day 15</button>
+        <button onclick="forceDay(19)" style="background: #ffeaa5; border: 3px solid white; border-radius: 40px; padding: 8px 16px; cursor: pointer; box-shadow: 0 4px 0 #dbb786;">🌙 Day 19</button>
+        <button onclick="forceDay(21)" style="background: #ffeaa5; border: 3px solid white; border-radius: 40px; padding: 8px 16px; cursor: pointer; box-shadow: 0 4px 0 #dbb786;">🌙 Day 21</button>
+        <button onclick="forceDay(23)" style="background: #ffeaa5; border: 3px solid white; border-radius: 40px; padding: 8px 16px; cursor: pointer; box-shadow: 0 4px 0 #dbb786;">🌙 Day 23</button>
+        <button onclick="forceDay(27)" style="background: #ffeaa5; border: 3px solid white; border-radius: 40px; padding: 8px 16px; cursor: pointer; box-shadow: 0 4px 0 #dbb786;">🌟 Day 27</button>
+        <button onclick="forceDay(30)" style="background: #ffb3c6; border: 3px solid white; border-radius: 40px; padding: 8px 16px; cursor: pointer; box-shadow: 0 4px 0 #d48d8d;">🎉 Day 30</button>
+        <button onclick="resetToRealDate()" style="background: #d4f5d4; border: 3px solid white; border-radius: 40px; padding: 8px 16px; cursor: pointer; box-shadow: 0 4px 0 #8fb36a; width: 100%; margin-top: 10px;">🔁 Reset to Real Date</button>
+    </div>
+    <p style="font-size: 0.8rem; color: #666; margin-top: 15px;">⚠️ Test mode only - removes when deployed</p>
+</div> -->
+
+
+<!--
+
+
+
+<div style="position: fixed; bottom: 20px; right: 20px; z-index: 9999;">
+
+    <button id="testToggleBtn" 
+            style="background: linear-gradient(145deg, #ffb3c6, #ff8da1); border: 4px solid white; border-bottom: 6px solid #d48d8d; border-radius: 60px; padding: 12px 24px; color: #4a3b4c; font-weight: bold; font-size: 1rem; cursor: pointer; box-shadow: 0 8px 0 #b45f6f; transition: 0.05s; display: flex; align-items: center; gap: 8px; margin-bottom: 10px;">
+        🧪 <span id="testToggleText">Show Test Panel</span> 🧪
+    </button>
+    
+
+    <div id="testPanel" style="display: none; background: white; border: 6px solid #ffb3c6; border-radius: 30px; padding: 20px; box-shadow: 0 10px 0 #d48d8d; max-width: 300px; animation: slideUp 0.3s;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+            <h3 style="color: #613a4b; margin: 0;">🧪 TEST MODE</h3>
+            <button id="closeTestPanel" style="background: none; border: none; font-size: 1.5rem; cursor: pointer; color: #d48d8d;">✕</button>
+        </div>
+        <p style="margin-bottom: 10px;">Current day: <strong id="testCurrentDay">1</strong></p>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+            <button onclick="forceDay(1)" style="background: #ffdbeb; border: 3px solid white; border-radius: 40px; padding: 8px 16px; cursor: pointer; box-shadow: 0 4px 0 #e68a9e; border: none; font-weight: bold;">Day 1</button>
+            <button onclick="forceDay(2)" style="background: #ffdbeb; border: 3px solid white; border-radius: 40px; padding: 8px 16px; cursor: pointer; box-shadow: 0 4px 0 #e68a9e; border: none; font-weight: bold;">Day 2</button>
+            <button onclick="forceDay(15)" style="background: #ffeaa5; border: 3px solid white; border-radius: 40px; padding: 8px 16px; cursor: pointer; box-shadow: 0 4px 0 #dbb786; border: none; font-weight: bold;">✨ Day 15</button>
+            <button onclick="forceDay(19)" style="background: #ffeaa5; border: 3px solid white; border-radius: 40px; padding: 8px 16px; cursor: pointer; box-shadow: 0 4px 0 #dbb786; border: none; font-weight: bold;">🌙 Day 19</button>
+            <button onclick="forceDay(21)" style="background: #ffeaa5; border: 3px solid white; border-radius: 40px; padding: 8px 16px; cursor: pointer; box-shadow: 0 4px 0 #dbb786; border: none; font-weight: bold;">🌙 Day 21</button>
+            <button onclick="forceDay(23)" style="background: #ffeaa5; border: 3px solid white; border-radius: 40px; padding: 8px 16px; cursor: pointer; box-shadow: 0 4px 0 #dbb786; border: none; font-weight: bold;">🌙 Day 23</button>
+            <button onclick="forceDay(27)" style="background: #ffeaa5; border: 3px solid white; border-radius: 40px; padding: 8px 16px; cursor: pointer; box-shadow: 0 4px 0 #dbb786; border: none; font-weight: bold;">🌟 Day 27</button>
+            <button onclick="forceDay(30)" style="background: #ffb3c6; border: 3px solid white; border-radius: 40px; padding: 8px 16px; cursor: pointer; box-shadow: 0 4px 0 #d48d8d; border: none; font-weight: bold;">🎉 Day 30</button>
+            <button onclick="resetToRealDate()" style="background: #d4f5d4; border: 3px solid white; border-radius: 40px; padding: 8px 16px; cursor: pointer; box-shadow: 0 4px 0 #8fb36a; width: 100%; margin-top: 10px; border: none; font-weight: bold;">🔁 Reset to Real Date</button>
+        </div>
+        <p style="font-size: 0.7rem; color: #999; margin-top: 15px; font-style: italic;">⚠️ Test mode only - disappears when deployed</p>
+    </div>
+</div> -->
+
+
+<!--
+<script>
+// ===== TOGGLEABLE TEST PANEL SCRIPT =====
+document.addEventListener('DOMContentLoaded', function() {
+    const testToggleBtn = document.getElementById('testToggleBtn');
+    const testPanel = document.getElementById('testPanel');
+    const closeTestPanel = document.getElementById('closeTestPanel');
+    const testToggleText = document.getElementById('testToggleText');
+    
+    if (testToggleBtn && testPanel) {
+        // Toggle panel on button click
+        testToggleBtn.addEventListener('click', function(e) {
+            e.stopPropagation();
+            if (testPanel.style.display === 'none' || testPanel.style.display === '') {
+                testPanel.style.display = 'block';
+                testToggleText.textContent = 'Hide Test Panel';
+                testToggleBtn.style.background = 'linear-gradient(145deg, #d48d8d, #b45f6f)';
+            } else {
+                testPanel.style.display = 'none';
+                testToggleText.textContent = 'Show Test Panel';
+                testToggleBtn.style.background = 'linear-gradient(145deg, #ffb3c6, #ff8da1)';
+            }
+        });
+    }
+    
+    // Close button inside panel
+    if (closeTestPanel) {
+        closeTestPanel.addEventListener('click', function() {
+            testPanel.style.display = 'none';
+            testToggleText.textContent = 'Show Test Panel';
+            testToggleBtn.style.background = 'linear-gradient(145deg, #ffb3c6, #ff8da1)';
+        });
+    }
+    
+    // Click outside to close (optional)
+    document.addEventListener('click', function(e) {
+        if (testPanel && testToggleBtn && 
+            !testPanel.contains(e.target) && 
+            !testToggleBtn.contains(e.target) && 
+            testPanel.style.display === 'block') {
+            testPanel.style.display = 'none';
+            testToggleText.textContent = 'Show Test Panel';
+            testToggleBtn.style.background = 'linear-gradient(145deg, #ffb3c6, #ff8da1)';
+        }
+    });
+});
+</script>  -->
+
+<!-- Keep your existing test functions here -->
+
+<!--
+<script>
+// ===== TEST FUNCTIONS - DO NOT REMOVE! =====
+function forceDay(day) {
+    console.log(`🧪 TEST: Forcing day to ${day}`);
+    
+    if (!window.originalGetCurrentDay) {
+        window.originalGetCurrentDay = getCurrentDayFromDate;
+    }
+    
+    getCurrentDayFromDate = function() {
+        return day;
+    };
+    
+    ramadanState.currentDay = day;
+    ramadanState.lastVisit = new Date().toDateString();
+    localStorage.setItem('ramadanJourney1446', JSON.stringify(ramadanState));
+    
+    renderJourneyMap();
+    updateSidebar();
+    
+    document.getElementById('testCurrentDay').innerText = day;
+}
+
+function resetToRealDate() {
+    console.log('🧪 TEST: Resetting to real date');
+    
+    if (window.originalGetCurrentDay) {
+        getCurrentDayFromDate = window.originalGetCurrentDay;
+    }
+    
+    ramadanState.currentDay = getCurrentDayFromDate();
+    ramadanState.lastVisit = new Date().toDateString();
+    localStorage.setItem('ramadanJourney1446', JSON.stringify(ramadanState));
+    
+    renderJourneyMap();
+    updateSidebar();
+    
+    document.getElementById('testCurrentDay').innerText = ramadanState.currentDay;
+}
+</script> -->
+
+
+
+<!--<script>
+// ===== TEST FUNCTIONS - Remove before deploying! =====
+function forceDay(day) {
+    console.log(`🧪 TEST: Forcing day to ${day}`);
+    
+    // Save original function
+    if (!window.originalGetCurrentDay) {
+        window.originalGetCurrentDay = getCurrentDayFromDate;
+    }
+    
+    // Override the date function
+    getCurrentDayFromDate = function() {
+        return day;
+    };
+    
+    // Update state
+    ramadanState.currentDay = day;
+    ramadanState.lastVisit = new Date().toDateString();
+    localStorage.setItem('ramadanJourney1446', JSON.stringify(ramadanState));
+    
+    // Re-render
+    renderJourneyMap();
+    updateSidebar();
+    
+    document.getElementById('testCurrentDay').innerText = day;
+}
+
+function resetToRealDate() {
+    console.log('🧪 TEST: Resetting to real date');
+    
+    // Restore original function
+    if (window.originalGetCurrentDay) {
+        getCurrentDayFromDate = window.originalGetCurrentDay;
+    }
+    
+    // Update to real date
+    ramadanState.currentDay = getCurrentDayFromDate();
+    ramadanState.lastVisit = new Date().toDateString();
+    localStorage.setItem('ramadanJourney1446', JSON.stringify(ramadanState));
+    
+    // Re-render
+    renderJourneyMap();
+    updateSidebar();
+    
+    document.getElementById('testCurrentDay').innerText = ramadanState.currentDay;
+}
+</script>-->
+
+
+
+
+
+</body>
+</html>

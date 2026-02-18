@@ -1,0 +1,39 @@
+{
+  "1446": {
+    "year": 1447,
+    "startDate": "2026-02-19",
+    "endDate": "2026-03-20",
+    "days": {
+      "1": { "gregorian": "February 19, 2026", "hijriDay": 1, "weekday": "Thursday" },
+      "2": { "gregorian": "February 20, 2026", "hijriDay": 2, "weekday": "Friday", "isJummah": true },
+      "3": { "gregorian": "February 21, 2026", "hijriDay": 3, "weekday": "Saturday" },
+      "4": { "gregorian": "February 22, 2026", "hijriDay": 4, "weekday": "Sunday" },
+      "5": { "gregorian": "February 23, 2026", "hijriDay": 5, "weekday": "Monday" },
+      "6": { "gregorian": "February 24, 2026", "hijriDay": 6, "weekday": "Tuesday" },
+      "7": { "gregorian": "February 25, 2026", "hijriDay": 7, "weekday": "Wednesday" },
+      "8": { "gregorian": "February 26, 2026", "hijriDay": 8, "weekday": "Thursday" },
+      "9": { "gregorian": "February 27, 2026", "hijriDay": 9, "weekday": "Friday", "isJummah": true },
+      "10": { "gregorian": "February 28, 2026", "hijriDay": 10, "weekday": "Saturday" },
+      "11": { "gregorian": "March 1, 2026", "hijriDay": 11, "weekday": "Sunday" },
+      "12": { "gregorian": "March 2, 2026", "hijriDay": 12, "weekday": "Monday" },
+      "13": { "gregorian": "March 3, 2026", "hijriDay": 13, "weekday": "Tuesday" },
+      "14": { "gregorian": "March 4, 2026", "hijriDay": 14, "weekday": "Wednesday" },
+      "15": { "gregorian": "March 5, 2026", "hijriDay": 15, "weekday": "Thursday", "special": "🎉 Wiladat Imam Hassan (AS)" },
+      "16": { "gregorian": "March 6, 2026", "hijriDay": 16, "weekday": "Friday", "isJummah": true },
+      "17": { "gregorian": "March 7, 2026", "hijriDay": 17, "weekday": "Saturday" },
+      "18": { "gregorian": "March 8, 2026", "hijriDay": 18, "weekday": "Sunday" },
+      "19": { "gregorian": "March 9, 2026", "hijriDay": 19, "weekday": "Monday", "special": "🌙 Laylatul Qadr (19th)" },
+      "20": { "gregorian": "March 10, 2026", "hijriDay": 20, "weekday": "Tuesday" },
+      "21": { "gregorian": "March 11, 2026", "hijriDay": 21, "weekday": "Wednesday", "special": "🌙 Laylatul Qadr (21st)" },
+      "22": { "gregorian": "March 12, 2026", "hijriDay": 22, "weekday": "Thursday" },
+      "23": { "gregorian": "March 13, 2026", "hijriDay": 23, "weekday": "Friday", "isJummah": true, "special": "🌙 Laylatul Qadr (23rd)" },
+      "24": { "gregorian": "March 14, 2026", "hijriDay": 24, "weekday": "Saturday" },
+      "25": { "gregorian": "March 15, 2026", "hijriDay": 25, "weekday": "Sunday" },
+      "26": { "gregorian": "March 16, 2026", "hijriDay": 26, "weekday": "Monday" },
+      "27": { "gregorian": "March 17, 2026", "hijriDay": 27, "weekday": "Tuesday", "special": "🌙 Laylatul Qadr (27th)" },
+      "28": { "gregorian": "March 18, 2026", "hijriDay": 28, "weekday": "Wednesday" },
+      "29": { "gregorian": "March 19, 2026", "hijriDay": 29, "weekday": "Thursday" },
+      "30": { "gregorian": "March 20, 2026", "hijriDay": 30, "weekday": "Friday", "isJummah": true }
+    }
+  }
+}
