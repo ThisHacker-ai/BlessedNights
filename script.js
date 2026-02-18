@@ -1534,7 +1534,7 @@ ${learningText}
 
 ━━━━━━━━━
 🌟 More duas & activities everyday:
-${window.location.href.split('?')[0]}?day=${day}
+https://blessednights.pages.dev/
 ━━━━━━━━━
 `;
 
