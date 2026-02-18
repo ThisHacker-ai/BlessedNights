@@ -883,9 +883,9 @@ const BADGES = {
     'laylatul-23': { name: '🌙 Laylatul Qadr (23)', icon: '🌙', condition: (s) => s.completedDays.includes(23) },
     'laylatul-27': { name: '✨ Laylatul Qadr (27)', icon: '✨', condition: (s) => s.completedDays.includes(27) },
     'wiladat': { name: '👑 Imam Hassan (AS)', icon: '👑', condition: (s) => s.completedDays.includes(15) },
-    'good-deeds-10': { name: '💚 10 Good Deeds', icon: '💚', condition: (s) => s.totalGoodDeeds >= 10 },
-    'good-deeds-50': { name: '💚 50 Good Deeds', icon: '💚', condition: (s) => s.totalGoodDeeds >= 50 },
-    'good-deeds-100': { name: '💚 100 Good Deeds', icon: '💚', condition: (s) => s.totalGoodDeeds >= 100 }
+    'good-deeds-10': { name: '💚 10 Stars', icon: '💚', condition: (s) => s.totalGoodDeeds >= 10 },
+    'good-deeds-50': { name: '💚 50 Stars', icon: '💚', condition: (s) => s.totalGoodDeeds >= 50 },
+    'good-deeds-100': { name: '💚 100 Stars', icon: '💚', condition: (s) => s.totalGoodDeeds >= 100 }
 };
 
 // ===== AWARD BADGE (called from buttons) =====
