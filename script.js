@@ -115,16 +115,18 @@ function useFallbackData() {
 // ===== DETERMINE CURRENT DAY =====
 function getCurrentDayFromDate() {
     const today = new Date();
-    const startDate = new Date('2026-02-19');
-    const endDate = new Date('2026-03-20');
-    
-    if (today < startDate) return 1;
-    if (today > endDate) return 30;
-    
+    const startDate = new Date(2026, 1, 19); // Feb = 1 (0-based)
+
+    // Normalize both to midnight
+    today.setHours(0, 0, 0, 0);
+    startDate.setHours(0, 0, 0, 0);
+
     const diffTime = today - startDate;
     const diffDays = Math.floor(diffTime / (1000 * 60 * 60 * 24));
+
     return Math.min(diffDays + 1, 30);
 }
+
 
 // ===== FORMAT DATE DISPLAY =====
 function formatDateDisplay(dayNumber) {
